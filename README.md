@@ -1,5 +1,6 @@
 # Session2MainTask
 adding
+- sum
 - order by :
 - asccending
 - descending
