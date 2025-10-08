@@ -10,7 +10,7 @@ do
 
     list.Add("P - Print numbers");
     list.Add("A - Add a number");
-    list.Add("M - Display the Average& Sum of the numbers");
+    list.Add("M - Display the Average & Sum of the numbers");
     list.Add("S - Display the smallest number");
     list.Add("L - Display the largest number");
     list.Add("O - Order number by ' ASC ' or ' DESC '");
@@ -119,7 +119,7 @@ do
             break;
 
         case 'M':
-            Console.WriteLine("You have selected Display Average of the numbers");
+            Console.WriteLine("You have selected Display Average & sum  of the numbers");
             // sum / count
             if (List2.Count == 0)
             {
