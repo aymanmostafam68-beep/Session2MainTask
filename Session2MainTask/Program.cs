@@ -10,7 +10,7 @@ do
 
     list.Add("P - Print numbers");
     list.Add("A - Add a number");
-    list.Add("M - Display the Average of the numbers");
+    list.Add("M - Display the Average& Sum of the numbers");
     list.Add("S - Display the smallest number");
     list.Add("L - Display the largest number");
     list.Add("O - Order number by ' ASC ' or ' DESC '");
@@ -132,14 +132,21 @@ do
             else
             {
                 double sum = 0;
+                string numbers ="";
                 for (int i = 0; i < List2.Count; i++)
                 {
                     sum += List2[i];
+                    numbers += $"{List2[i].ToString()}" + "+";
+
                 }
                 double average = sum / List2.Count;
+                numbers = numbers.TrimEnd('+');
+
                 Console.ForegroundColor = ConsoleColor.Green;
                 Console.WriteLine("------------------------");
                 Console.WriteLine($"The average is {average}");
+                Console.WriteLine($"Sum of {numbers} is {sum} and Average is {average}");
+
                 Console.WriteLine("------------------------");
                 Console.ForegroundColor = ConsoleColor.White;
             }
